@@ -1,13 +1,180 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.container {
+  max-width: 500px;
+  margin: auto;
+  font-family: Arial;
+  padding: 10px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: rgb(165, 165, 165);
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.form {
+  background: #f3f3f3;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* الكارد */
+li {
+  background: #fff;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column; /* 👈 مهم */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* بيانات العميل */
+li strong {
+  font-size: 16px;
+}
+
+li span {
+  display: block;
+  margin: 3px 0;
+  color: #555;
+}
+
+li p {
+  margin: 5px 0 10px;
+  color: #777;
+}
+
+/* الأزرار تحت */
+.actions {
+  display: flex;
+  gap: 10px;
+  /* justify-content: center; */
+  justify-content: flex-start;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.row input {
+  flex: 1;
+}
+
+.row button {
+  background: #17a2b8;
+  white-space: nowrap;
+}
+
+.locationBox {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.locationBox h5 {
+  margin: 5px 0;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.row input {
+  flex: 1;
+}
+
+.row button {
+  background: #007bff;
+  white-space: nowrap;
+  padding: 6px 10px;
+}
+
+
+.phoneRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.phoneActions {
+  display: flex;
+  gap: 6px;
+}
+
+.phoneActions button {
+  background: #f1f1f1;
+  color: black;
+  border-radius: 6px;
+  padding: 4px 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.phoneActions button:hover {
+  background: #ddd;
 }
